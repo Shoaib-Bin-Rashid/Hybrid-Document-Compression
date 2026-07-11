@@ -1,0 +1,25 @@
+# Virtual Environments
+venv/
+env/
+.env
+
+# MacOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDEs
+.idea/
+.vscode/
+
+# Ignore heavy datasets (we provide a script to download them instead)
+dataset/
+
+# Ignore generated results to avoid bloat
+results/
+
+# Ignore obsolete drafts
+archive_drafts/
