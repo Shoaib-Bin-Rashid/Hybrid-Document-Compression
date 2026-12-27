@@ -45,9 +45,19 @@ pip install -r requirements.txt
 ```
 
 ### 2. Run the Core Algorithm
-To compress a single image and view the reconstructed output:
+A small sample document is bundled at `dataset/sample_document.png`, so the demo
+runs out of the box:
 ```bash
-python main.py
+python main.py                         # uses the bundled sample
+python main.py --image path/to/doc.png # or your own grayscale document
+```
+
+### 3. Run the Tests
+A small pytest suite verifies the central guarantee — that the foreground (text)
+layer is reconstructed bit-for-bit while the data still shrinks:
+```bash
+pip install pytest
+python -m pytest -q
 ```
 
 ---

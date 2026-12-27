@@ -1,5 +1,6 @@
 # Virtual Environments
 venv/
+.venv/
 env/
 .env
 
@@ -15,8 +16,9 @@ __pycache__/
 .idea/
 .vscode/
 
-# Ignore heavy datasets (we provide a script to download them instead)
-dataset/
+# Ignore heavy datasets, but keep the small bundled sample so the demo runs out of the box
+dataset/*
+!dataset/sample_document.png
 
 # Ignore generated results to avoid bloat
 results/

@@ -23,7 +23,7 @@ def format_size(size_bytes):
         return f"{size_bytes / (1024 * 1024):.2f} MB"
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Hybrid Document Compression Forensics")
-    parser.add_argument('--image', type=str, default='dataset/qit05f00-page2_20.png', help="Path to document image")
+    parser.add_argument('--image', type=str, default='dataset/sample_document.png', help="Path to document image")
     args = parser.parse_args()
     sample_img_path = args.image
     if not os.path.exists(sample_img_path):
